@@ -2,7 +2,7 @@
 
 ## Objective
 
-Finds unused VCR cassettes and secrets inside them, and redacts tokens, cookies and personal data while keeping them replayable
+Find the VCR cassettes that no spec uses and the secrets inside the others, and redact them so that they still replay.
 
 ## Scope
 

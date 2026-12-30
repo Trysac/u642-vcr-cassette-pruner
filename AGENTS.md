@@ -27,8 +27,8 @@ It stops at the first failure.
 |---|---|
 | `lib/trysac/vcr_cassette_pruner.rb` | The entry point (`require "trysac/vcr_cassette_pruner"`); it requires the rest of `lib/`. |
 | `lib/trysac/vcr_cassette_pruner/` | The library, module `Trysac::VcrCassettePruner`, one constant per file; its public methods are the public API. |
-| `spec/` | RSpec specs (`*_spec.rb`, mirroring `lib/`), including property specs. |
-| `spec/fixtures/` | Optional fixtures and golden files used by specs. |
+| `spec/` | RSpec specs (`*_spec.rb`, mirroring `lib/`). `spec/support/` has their helpers. |
+| `spec/fixtures/` | Cassettes recorded by the real VCR; all their secrets are invented. |
 | `scripts/` | The single definition of the quality gates (`check.rb`) and the factory's dependency tool. |
 | `docs/` | Architecture, decisions (ADRs), testing, security, project record, stack. |
 | `fabrica.json` | Install and check commands used by the factory and CI. |
@@ -39,11 +39,11 @@ It stops at the first failure.
 
 - Ruby 4.0 or newer, `# frozen_string_literal: true` at the top of every file, double-quoted
   strings, clean under RuboCop.
-- Standard library only unless an ADR in `docs/decisions/` justifies a dependency.
+- Runtime dependencies are `prism` and `rake` (ADR 0002); another one needs an ADR in `docs/decisions/`.
 - Every public module, class, constant and method has a YARD comment; invalid input raises a
   documented `ArgumentError` subclass of the library, never returns nil or a sentinel.
 - Write the failing spec first; specs use every literal of the acceptance items verbatim, and
-  property specs (generated inputs from a fixed `Random` seed) cover invariants.
+  a redacted cassette must replay with the real VCR.
 - CI-only conformance specs (external tools or downloads) carry the `:conformance` tag; only CI
   runs them.
 - Every behavior change updates `README.md` usage, `CHANGELOG.md` (Unreleased) and, if it is a

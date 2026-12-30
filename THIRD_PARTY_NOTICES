@@ -1,0 +1,17 @@
+Third-party notices of u642-vcr-cassette-pruner
+
+This software uses the packages below. Each one keeps its own license.
+
+================================================================================
+prism 2.1.0 (gem)
+License: MIT
+Source: https://rubygems.org/gems/prism/versions/2.1.0
+
+The license text was not found in the installed package.
+
+================================================================================
+rake 13.4.2 (gem)
+License: MIT
+Source: https://rubygems.org/gems/rake/versions/13.4.2
+
+The license text was not found in the installed package.

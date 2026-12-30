@@ -1,7 +1,8 @@
 # vcr-cassette-pruner
 
-> Finds unused VCR cassettes and secrets inside them, and redacts tokens, cookies and personal data while keeping them replayable Gem `u642-vcr-cassette-pruner`, module `Trysac::VcrCassettePruner`, MIT licensed, Ruby >= 4.0,
-> standard library only.
+> Finds unused VCR cassettes and secrets inside them, and redacts the secrets so that the cassettes still replay.
+> Gem `u642-vcr-cassette-pruner`, module `Trysac::VcrCassettePruner`, MIT licensed, Ruby >= 4.0. Runtime
+> dependencies: `prism` and `rake`.
 
 ## Docs
 

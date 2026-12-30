@@ -9,4 +9,6 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- `CassettePruner` with `unused`, `prune`, `secrets` and `redact`.
+- Rake tasks `cassettes:unused` and `cassettes:secrets`.
 - Initial project structure from the factory utility template.
