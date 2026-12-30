@@ -1,0 +1,35 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://api.example.test/session
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+      Host:
+      - api.example.test
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Content-Type:
+      - text/plain
+      Set-Cookie:
+      - session=invented-session; Path=/; HttpOnly
+      Content-Length:
+      - '7'
+      Connection:
+      - close
+    body:
+      encoding: UTF-8
+      string: welcome
+  recorded_at: Wed, 30 Dec 2026 19:36:17 GMT
+recorded_with: VCR 6.4.1

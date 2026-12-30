@@ -1,8 +1,15 @@
 # frozen_string_literal: true
 
+require "digest"
+require "fileutils"
+require "tempfile"
+require "tmpdir"
+require "yaml"
 require "trysac/vcr_cassette_pruner"
+require_relative "support/project"
 
 RSpec.configure do |config|
+  config.include Project
   config.expect_with :rspec do |expectations|
     expectations.include_chain_clauses_in_custom_matcher_descriptions = true
   end
