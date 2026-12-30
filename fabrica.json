@@ -1,0 +1,1 @@
+{"lang": "ruby", "package": "u642-vcr-cassette-pruner", "commands": {"install": [["bundle", "install"]], "check": [["ruby", "scripts/check.rb"]]}}
